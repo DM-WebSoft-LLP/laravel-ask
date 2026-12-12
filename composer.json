@@ -1,0 +1,39 @@
+{
+    "name": "dmwebsoft/laravel-ask",
+    "description": "Ask your Eloquent models questions in plain English — safely. AI turns a question into a validated, read-only query plan (never raw SQL), so it is injection-safe by design. Mock engine runs with zero setup; optional Claude engine for real NL. An AI Pod by DMAI / DM WebSoft.",
+    "keywords": ["laravel", "eloquent", "ai", "natural-language", "query", "claude", "mcp", "dmwebsoft"],
+    "license": "MIT",
+    "authors": [
+        { "name": "DM WebSoft LLP (DMAI)", "email": "bhargav@dmwebsoft.com" }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/database": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0",
+        "phpstan/phpstan": "^1.11"
+    },
+    "autoload": {
+        "psr-4": { "DMWebSoft\\LaravelAsk\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "DMWebSoft\\LaravelAsk\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse",
+        "demo": "php demo.php"
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["DMWebSoft\\LaravelAsk\\AskServiceProvider"]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
